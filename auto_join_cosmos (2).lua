@@ -7,7 +7,7 @@ local UserInputService = game:GetService("UserInputService")
 local VirtualUser = game:GetService("VirtualUser")
 local LocalPlayer = Players.LocalPlayer
 
-local GUI_NAME = "AutoJoinCosmos"
+local GUI_NAME = "Toilet Tower Defense"
 local MACRO_FILE = "AutoJoin_Macro.json"       -- các macro đã rec
 local SETTINGS_FILE = "AutoJoin_Settings.json" -- trạng thái nút On/Off + mục đã chọn
 
